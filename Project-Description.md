@@ -1,4 +1,5 @@
 Sophisticated Storage Create Integration is a full-featured integration with Create, making it possible to use Sophisticated Storage blocks on Create contraptions not only as simple storage blocks, but with all of their extensive inventory options and with almost all upgrades fully functional. This addon mod brings the power and flexibility of Sophisticated Storage into the moving world of Create, so your storage blocks can now travel on trains, rotating platforms, flying machines, and more — without losing any of their advanced capabilities.
+
 ![Sophisticated Storage on Create contraptions](https://github.com/user-attachments/assets/cf10b3d8-ab73-4ea4-b92a-8e20f3f2856b)
 
 ### Contraption Storage
