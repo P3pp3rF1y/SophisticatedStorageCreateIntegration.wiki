@@ -2,7 +2,7 @@ Sophisticated Storage Create Integration is a full-featured integration with Cre
 ![Sophisticated Storage on Create contraptions](https://github.com/user-attachments/assets/cf10b3d8-ab73-4ea4-b92a-8e20f3f2856b)
 
 ### Contraption Storage
-All Sophisticated Storage blocks—barrels, chests, and shulker boxes—can now be mounted on Create contraptions and will maintain full compatibility while in motion. Storage content remains persistent across movement, and upgrades, upgrade settings, and inventory settings (like memorized slots) are retained.
+All Sophisticated Storage blocks - barrels, chests, and shulker boxes - can now be mounted on Create contraptions and will maintain full compatibility while in motion. Storage content remains persistent across movement, and upgrades, upgrade settings, and inventory settings (like memorized slots) are retained.
 
 ### Upgrades
 Most upgrades from Sophisticated Storage work seamlessly on Create contraptions. Position-based upgrades like Pickup or Magnet use the contraption's dynamic position and the position of the actual storage to function at the correct position, stack upgrades expand slot capacity, crafting upgrade works with contents of the storage, ... 
