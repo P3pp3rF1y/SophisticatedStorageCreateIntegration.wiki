@@ -2,6 +2,7 @@ Sophisticated Storage Create Integration is a full-featured integration with Cre
 
 ![Sophisticated Storage on Create contraptions](https://github.com/user-attachments/assets/cf10b3d8-ab73-4ea4-b92a-8e20f3f2856b)
 
+[![Discord](https://img.shields.io/discord/810643286511190016?style=for-the-badge&logo=discord&label=Discord&labelColor=FFFFFF&color=5865F2)](https://discord.com/invite/ZNxRYScDS7)&nbsp;&nbsp;&nbsp;&nbsp;[![Twitter Badge](https://img.shields.io/badge/P3pp3rf1y-FFFFFF?style=for-the-badge&logo=x&logoColor=000000&label=Twitter&labelColor=FFFFFF&color=202020)](https://x.com/P3pp3rF1y)&nbsp;&nbsp;&nbsp;&nbsp;[![GitHub Badge](https://img.shields.io/badge/P3pp3rf1y-FFFFFF?style=for-the-badge&logo=github&logoColor=000000&label=GitHub&labelColor=FFFFFF&color=202020)](https://github.com/P3pp3rF1y)&nbsp;&nbsp;&nbsp;&nbsp;[![Ko-Fi Badge](https://img.shields.io/badge/P3pp3rf1y-FFFFFF?style=for-the-badge&logo=kofi&label=Ko-Fi&labelColor=FFFFFF&color=202020)](https://ko-fi.com/p3pp3rf1y)
 ### Contraption Storage
 All Sophisticated Storage blocks - barrels, chests, and shulker boxes - can now be mounted on Create contraptions and will maintain full compatibility while in motion. Storage content remains persistent across movement, and upgrades, upgrade settings, and inventory settings (like memorized slots) are retained.
 
